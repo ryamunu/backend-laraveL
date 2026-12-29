@@ -9,11 +9,13 @@ API REST para gestión de productos y categorías. Prueba técnica Full Stack.
 - **MySQL** >= 8.0
 - **Laragon** (recomendado) o cualquier servidor local con PHP y MySQL
 
+> Los comandos `migrate:fresh` eliminan las tablas existentes. Úsalos únicamente con una base de datos local desechable.
+
 ## Instalación
 
 ```bash
 # 1. Clonar el repositorio
-git clone <url-del-repo> laravel-api
+git clone https://github.com/ryamunu/backend-laraveL.git laravel-api
 cd laravel-api
 
 # 2. Instalar dependencias
@@ -50,7 +52,7 @@ php artisan serve
 
 ```bash
 # 1. Clonar el repositorio
-git clone <url-del-repo> laravel-api
+git clone https://github.com/ryamunu/backend-laraveL.git laravel-api
 cd laravel-api
 
 # 2. Copiar y configurar variables de entorno para Docker
